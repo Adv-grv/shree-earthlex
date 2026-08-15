@@ -7,6 +7,8 @@ import type { Database } from './types';
 const SUPABASE_URL = "https://kgvdkigmzewzsbzriwrg.supabase.co";
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_OrCJmC2j_6MDMAknzkDPwg_RDXPDTV0";
 
+
+
 // Import the supabase client like this:
 // import { supabase } from "@/integrations/supabase/client";
 
